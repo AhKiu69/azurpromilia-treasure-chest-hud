@@ -21,6 +21,11 @@
 2. [下载 chestmaster-0.1.1.zip](https://github.com/AhKiu69/azurpromilia-treasure-chest-hud/releases/download/v0.1.1/chestmaster-0.1.1.zip)。
 3. 在 AzurLua 管理器中点击「导入 Lua 模组」，选择 ZIP 后启用「宝箱距离提示」。
 
+## 相关模组
+
+- [特殊奇波距离提示](https://github.com/AhKiu69/azurpromilia-kibo-hud-range) — 扩大异色、闪光和星彩奇波的提示范围，显示客户端已知目标的方向与距离。
+- [奇波图鉴捕获进度](https://github.com/AhKiu69/azurpromilia-kibo-capture-book) — 标出附近捕获未满 5 次的可捕捉奇波，显示各物种的捕获进度和距离。
+
 ## 设置
 
 提示范围默认 5000 米，可在管理器中调整为 50 至 50000 米。调试日志默认关闭，开启后可查看宝箱类型、状态和坐标。
