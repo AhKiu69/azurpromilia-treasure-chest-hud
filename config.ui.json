@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "title": "宝箱距离提示",
+  "fields": [
+    {
+      "key": "range_m",
+      "type": "integer",
+      "label": "提示范围（米）",
+      "description": "显示范围内已加载或当前地图已有坐标的宝箱。",
+      "min": 50,
+      "max": 50000,
+      "step": 50,
+      "default": 5000
+    },
+    {
+      "key": "debug_log",
+      "type": "checkbox",
+      "label": "记录调试日志",
+      "description": "记录宝箱类型、状态、坐标、生成配置和交互参数。",
+      "default": false
+    }
+  ]
+}
